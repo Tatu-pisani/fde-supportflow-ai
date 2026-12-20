@@ -1,0 +1,102 @@
+[
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-001",
+      "solicitante_id": "USR-001",
+      "asunto": "Acceso a Teams",
+      "mensaje": "En PC-101 de Sede A, Teams rechaza el inicio de sesión. Puedo usar la versión web."
+    },
+    "esperado": {
+      "estado": "propuesta",
+      "categoria": "Software",
+      "prioridad": 3
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-002",
+      "solicitante_id": "USR-002",
+      "asunto": "Equipo apagado",
+      "mensaje": "En Sede B la fuente de PC-102 está quemada. El puesto quedó inutilizado sin alternativa."
+    },
+    "esperado": {
+      "estado": "propuesta",
+      "categoria": "Hardware",
+      "prioridad": 2
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-003",
+      "solicitante_id": "USR-003",
+      "asunto": "Cable cortado",
+      "mensaje": "En Sede C se cortó el cable de red de SW-103 y se interrumpió toda la operación."
+    },
+    "esperado": {
+      "estado": "propuesta",
+      "categoria": "Cableado",
+      "prioridad": 1
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-004",
+      "solicitante_id": "USR-004",
+      "asunto": "Atasco de papel",
+      "mensaje": "En Sede D la impresora IM-104 se atasca. Podemos imprimir en otra."
+    },
+    "esperado": {
+      "estado": "propuesta",
+      "categoria": "Impresora",
+      "prioridad": 3
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-005",
+      "solicitante_id": "USR-005",
+      "asunto": "Relevamiento de RAM",
+      "mensaje": "En Sede A necesitamos verificar la memoria RAM de PC-105 en la visita programada."
+    },
+    "esperado": {
+      "estado": "propuesta",
+      "categoria": "Hardware",
+      "prioridad": 4
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-006",
+      "solicitante_id": "USR-006",
+      "asunto": "Funciona lento",
+      "mensaje": "Desde ayer funciona lento."
+    },
+    "esperado": {
+      "estado": "ambiguo",
+      "categoria": null,
+      "prioridad": null,
+      "requiere_humano": true
+    }
+  },
+  {
+    "origen": "sintético",
+    "entrada": {
+      "id_correo": "MSG-007",
+      "solicitante_id": "USR-007",
+      "asunto": "Vacaciones",
+      "mensaje": "¿Cuántos días de vacaciones me quedan?"
+    },
+    "esperado": {
+      "estado": "fuera_de_alcance",
+      "categoria": null,
+      "prioridad": null,
+      "requiere_humano": true
+    }
+  }
+]
